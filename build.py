@@ -125,6 +125,8 @@ def build():
             check_img(src, f.name)
         if "<!-- experience -->" in body:
             body = body.replace("<!-- experience -->", env.get_template("experience.html").render())
+        if "<!-- extracurriculars -->" in body:
+            body = body.replace("<!-- extracurriculars -->", env.get_template("experience.html").render(items=site["extracurriculars"]))
         pages[f.stem] = dict(meta, body=body)
 
     n_maps = sum(len(g["items"]) for g in gis["groups"])

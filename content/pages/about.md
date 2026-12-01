@@ -14,6 +14,10 @@ At Arcadis, I work alongside project teams across a wide variety of transit and 
 
 <!-- experience -->
 
+## Extracurriculars
+
+<!-- extracurriculars -->
+
 ## Skills
 
 - **GIS & design:** ArcGIS Pro, ArcGIS Online, ArcPy, QGIS, AutoCAD, Adobe Creative Cloud

@@ -1,5 +1,5 @@
 <ol class="timeline">
-  {% for e in site.experience %}
+  {% for e in (items or site.experience) %}
   <li>
     <span class="when">{{ e.when }}</span>
     <strong>{{ e.title }}</strong>

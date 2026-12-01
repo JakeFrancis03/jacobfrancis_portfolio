@@ -282,3 +282,5 @@ figcaption { color: var(--muted); font-size: .9rem; margin-top: .65rem; line-hei
 .section.alt .card { background: var(--bg); }
 .section .chips li { font-size: .92rem; padding: .45rem .9rem; }
 .gallery > figure:first-child:nth-last-child(odd):not(:only-child) { grid-column: 1 / -1; }
+.section:not(.alt) .exp-grid .timeline > li { background: var(--surface); }
+.section.alt .tile { background: var(--bg); }
