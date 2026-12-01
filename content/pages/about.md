@@ -1,6 +1,5 @@
 ---
 title: About Me
-intro: Urban & Transit Planning · GIS · Data Analytics
 ---
 Planning and transportation professional experienced at the intersection of transit, construction and project management, and technical analysis.
 
