@@ -5,8 +5,9 @@ role: GEO 378 - Political Geographies
 year: Fall 2026
 tools: Comparative policy analysis, Ohio Revised Code, agency budget analysis
 category: academic
-cover: Projects_GEO378_SalesTax.jpg
+cover: Projects_GEO378_CoverSlide.jpg
 images:
+  - { src: Projects_GEO378_CoverSlide.jpg, caption: "Final presentation: A Critical Analysis of Ohio Transit Funding Schemas" }
   - { src: Projects_GEO378_SalesTax.jpg, caption: "Voter-approved transit sales tax: BCRTA and its Ohio peers" }
   - { src: Projects_GEO378_BudgetGap.jpg, caption: "BCRTA FY2026 operating costs vs. adopted revenue" }
 links: []

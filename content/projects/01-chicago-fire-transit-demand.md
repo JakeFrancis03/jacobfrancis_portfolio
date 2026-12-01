@@ -5,8 +5,9 @@ role: GEO 493 - Urban Field Experience (Capstone)
 year: Fall 2026
 tools: Field data collection, public transit data analysis, transit demand modeling
 category: academic
-cover: Projects_GEO493_Utilization.jpg
+cover: Projects_GEO493_CoverSlide.jpg
 images:
+  - { src: Projects_GEO493_CoverSlide.jpg, caption: "Final presentation, November 30, 2026" }
   - { src: Projects_GEO493_Utilization.jpg, caption: "Design-hour utilization by scenario and Red Line frequency" }
   - { src: Projects_GEO493_DemandVsSpace.jpg, caption: "Mid scenario: riders in the hour before kickoff vs. space available" }
 links: []
