@@ -22,7 +22,7 @@
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="{{ root }}index.html"><span class="mark">JF</span>{{ site.name }}</a>
-    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <button class="menu-toggle" aria-label="Open pages menu" aria-expanded="false"><span class="menu-label">Pages</span><span class="bars"><span></span><span></span><span></span></span></button>
     <nav class="site-nav">
       {% for item in site.nav %}
       {% set href = item.href if '://' in item.href else root ~ item.href %}

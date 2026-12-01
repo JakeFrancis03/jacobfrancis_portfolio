@@ -5,9 +5,10 @@ role: GEO 493 - Urban Field Experience (Capstone)
 year: Fall 2026
 tools: Field data collection, public transit data analysis, transit demand modeling
 category: academic
-cover:
-cover_label: Chicago, IL
-images: []
+cover: Projects_GEO493_Utilization.jpg
+images:
+  - { src: Projects_GEO493_Utilization.jpg, caption: "Design-hour utilization by scenario and Red Line frequency" }
+  - { src: Projects_GEO493_DemandVsSpace.jpg, caption: "Mid scenario: riders in the hour before kickoff vs. space available" }
 links: []
 ---
 My Urban & Regional Planning capstone, a 20-25 page urban field study report built around two weekend field trips to Chicago and presented to a faculty panel. The study looks at the Chicago Fire FC stadium planned for The 78 in the South Loop and asks whether today's transit network can handle the new event-day demand.

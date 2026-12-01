@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  /* Project graphics drawn from the GEO 493 model and the GEO 378 paper. 1600x1000 each (16:10). */
+  :root { --bg:#141012; --panel:#1c1618; --line:#3a2e31; --ink:#f3eeee; --muted:#b3a8aa; --maroon:#8e2f3b; --rose:#d0717a; --sand:#e8c9a0; --grey:#6d6265; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #000; font-family: Inter, sans-serif; color: var(--ink); }
+  .g { width: 1600px; height: 1000px; background: var(--bg); padding: 80px 96px; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+  .g + .g { margin-top: 20px; }
+  .kicker { color: var(--rose); font-size: 26px; font-weight: 600; letter-spacing: .01em; }
+  h1 { font: 800 60px/1.08 "Inter Display", Inter, sans-serif; letter-spacing: -0.02em; margin: 14px 0 0; max-width: 1250px; }
+  .sub { color: var(--muted); font-size: 26px; margin-top: 18px; max-width: 1200px; line-height: 1.4; }
+  .src { position: absolute; left: 96px; bottom: 36px; color: var(--grey); font-size: 19px; }
+  .topo { position: absolute; inset: 0; opacity: .10; color: var(--rose); }
+  .body { flex: 1; position: relative; margin-top: 44px; }
+  svg text { font-family: Inter, sans-serif; }
+</style></head>
+<body>
+
+<!-- 1. GEO 493 cover: utilization by scenario -->
+<div class="g" id="g493a">
+  <div class="kicker">GEO 493 · Design-hour transit model · The 78, Chicago</div>
+  <h1>Can transit carry a sold-out match day?</h1>
+  <div class="sub">Share of available transit space used in the hour before kickoff, by scenario and Red Line frequency. Above 1.0, the network cannot carry the crowd.</div>
+  <div class="body">
+    <svg width="1408" height="560" viewBox="0 0 1408 560">
+      <!-- axis: 0..2.0 over 440px; baseline y=470 -->
+      <g stroke="#3a2e31" stroke-width="1">
+        <line x1="90" x2="1400" y1="470" y2="470"/><line x1="90" x2="1400" y1="360" y2="360"/>
+        <line x1="90" x2="1400" y1="250" y2="250"/><line x1="90" x2="1400" y1="140" y2="140"/><line x1="90" x2="1400" y1="30" y2="30"/>
+      </g>
+      <g fill="#b3a8aa" font-size="22" text-anchor="end">
+        <text x="70" y="477">0</text><text x="70" y="367">0.5</text><text x="70" y="257">1.0</text><text x="70" y="147">1.5</text><text x="70" y="37">2.0</text>
+      </g>
+      <!-- capacity line at 1.0 -->
+      <line x1="90" x2="1400" y1="250" y2="250" stroke="#e8c9a0" stroke-width="3" stroke-dasharray="10 8"/>
+      <text x="96" y="238" fill="#e8c9a0" font-size="22" font-weight="600">Capacity (1.0)</text>
+      <!-- bars: height = v*220 -->
+      <g font-size="26" font-weight="700" text-anchor="middle">
+        <!-- Low -->
+        <rect x="190" y="388.6" width="140" height="81.4" rx="6" fill="#8e2f3b"/><text x="260" y="374" fill="#f3eeee">0.37</text>
+        <rect x="345" y="368.8" width="140" height="101.2" rx="6" fill="#d0717a"/><text x="415" y="354" fill="#f3eeee">0.46</text>
+        <!-- Mid -->
+        <rect x="620" y="298.4" width="140" height="171.6" rx="6" fill="#8e2f3b"/><text x="690" y="284" fill="#f3eeee">0.78</text>
+        <rect x="775" y="252.2" width="140" height="217.8" rx="6" fill="#d0717a"/><text x="845" y="226" fill="#f3eeee">0.99</text>
+        <!-- High -->
+        <rect x="1050" y="153.2" width="140" height="316.8" rx="6" fill="#8e2f3b"/><text x="1120" y="139" fill="#f3eeee">1.44</text>
+        <rect x="1205" y="69.6" width="140" height="400.4" rx="6" fill="#d0717a"/><text x="1275" y="55" fill="#f3eeee">1.82</text>
+      </g>
+      <g fill="#f3eeee" font-size="26" font-weight="600" text-anchor="middle">
+        <text x="337" y="515">Low</text><text x="767" y="515">Mid</text><text x="1197" y="515">High</text>
+      </g>
+      <g fill="#b3a8aa" font-size="20" text-anchor="middle">
+        <text x="337" y="545">2,500 homes · 12% of fans by transit</text><text x="767" y="545">5,000 homes · 25% by transit</text><text x="1197" y="545">10,000 homes · 41% by transit</text>
+      </g>
+    </svg>
+    <div style="position:absolute;right:0;top:-6px;display:flex;gap:28px;font-size:21px;color:#b3a8aa">
+      <span><span style="display:inline-block;width:18px;height:18px;background:#8e2f3b;border-radius:4px;vertical-align:-3px;margin-right:8px"></span>Trains every 7.5 min</span>
+      <span><span style="display:inline-block;width:18px;height:18px;background:#d0717a;border-radius:4px;vertical-align:-3px;margin-right:8px"></span>Trains every 10 min</span>
+    </div>
+  </div>
+  <div class="src">Jacob S. Francis · GEO 493 Urban Field Study, Fall 2026 · Field counts Sept 26, 2026; CTA ridership; FHWA; TCQSM; NHTS 2017</div>
+</div>
+
+<!-- 2. GEO 493: demand vs space, mid scenario -->
+<div class="g" id="g493b">
+  <div class="kicker">GEO 493 · Mid scenario, hour before kickoff</div>
+  <h1>Fans are 83% of the peak-hour load</h1>
+  <div class="sub">Riders near The 78 in the design hour compared with the space open on Red Line trains and nearby buses (trains every 7.5 min).</div>
+  <div class="body">
+    <svg width="1408" height="600" viewBox="0 0 1408 600">
+      <!-- scale: 6,080 => 1150px ; x0=230 -->
+      <text x="0" y="118" fill="#f3eeee" font-size="28" font-weight="700">Riders</text>
+      <text x="0" y="150" fill="#b3a8aa" font-size="21">4,772</text>
+      <rect x="230" y="80" width="83.2" height="90" fill="#6d6265"/>
+      <rect x="313.2" y="80" width="70.4" height="90" fill="#d0717a"/>
+      <rect x="383.6" y="80" width="749" height="90" fill="#8e2f3b"/>
+      <text x="1120" y="135" fill="#f3eeee" font-size="26" font-weight="700" text-anchor="end">Fans 3,960</text>
+
+      <text x="0" y="298" fill="#f3eeee" font-size="28" font-weight="700">Space</text>
+      <text x="0" y="330" fill="#b3a8aa" font-size="21">6,080</text>
+      <rect x="230" y="260" width="968.4" height="90" fill="#3a2e31"/>
+      <rect x="1198.4" y="260" width="181.6" height="90" fill="#4d3d41"/>
+      <text x="250" y="315" fill="#f3eeee" font-size="26" font-weight="600">Red Line 5,120</text>
+      <text x="1289" y="315" fill="#f3eeee" font-size="22" font-weight="600" text-anchor="middle">Bus 960</text>
+
+      <line x1="1132.6" x2="1132.6" y1="60" y2="370" stroke="#e8c9a0" stroke-width="3" stroke-dasharray="8 7"/>
+      <text x="1132.6" y="408" fill="#e8c9a0" font-size="24" font-weight="700" text-anchor="middle">78% full</text>
+
+      <g font-size="22" fill="#b3a8aa">
+        <rect x="230" y="470" width="20" height="20" rx="4" fill="#6d6265"/><text x="262" y="487">Today's Saturday riders · 440</text>
+        <rect x="640" y="470" width="20" height="20" rx="4" fill="#d0717a"/><text x="672" y="487">New residents (5,000 homes) · 372</text>
+        <rect x="1090" y="470" width="20" height="20" rx="4" fill="#8e2f3b"/><text x="1122" y="487">Fans by transit · 3,960</text>
+      </g>
+      <text x="230" y="530" fill="#b3a8aa" font-size="21">In the busiest 15 minutes, with trains every 10 minutes, the mid scenario reaches 1.20: over capacity.</text>
+    </svg>
+  </div>
+  <div class="src">Jacob S. Francis · GEO 493 Urban Field Study, Fall 2026 · 22,000-seat stadium; half of each train counted as free on arrival</div>
+</div>
+
+<!-- 3. GEO 378 cover: dedicated local sales tax -->
+<div class="g" id="g378a">
+  <div class="kicker">GEO 378 · Political Geographies · Ohio transit funding</div>
+  <h1>Three peers built a county tax base. BCRTA has none.</h1>
+  <div class="sub">Voter-approved transit sales tax by agency. Ohio law lets a regional transit authority levy up to 1.5% once voters approve it.</div>
+  <div class="body">
+    <svg width="1408" height="560" viewBox="0 0 1408 560">
+      <!-- scale 1.5% => 1000px ; x0=360 -->
+      <g stroke="#3a2e31"><line x1="360" x2="360" y1="10" y2="470"/><line x1="693" x2="693" y1="10" y2="470"/><line x1="1027" x2="1027" y1="10" y2="470"/><line x1="1360" x2="1360" y1="10" y2="470"/></g>
+      <g fill="#b3a8aa" font-size="20" text-anchor="middle"><text x="360" y="505">0%</text><text x="693" y="505">0.5%</text><text x="1027" y="505">1.0%</text><text x="1360" y="505" text-anchor="end">1.5% legal max</text></g>
+      <g font-size="28" font-weight="700" fill="#f3eeee">
+        <text x="0" y="68">COTA</text><text x="0" y="178">Metro (SORTA)</text><text x="0" y="288">GDRTA</text><text x="0" y="398" fill="#d0717a">BCRTA</text>
+      </g>
+      <g font-size="20" fill="#b3a8aa">
+        <text x="0" y="96">Columbus</text><text x="0" y="206">Cincinnati</text><text x="0" y="316">Dayton</text><text x="0" y="426">Butler County</text>
+      </g>
+      <rect x="360" y="30" width="667" height="74" rx="6" fill="#8e2f3b"/><text x="1045" y="77" fill="#f3eeee" font-size="26" font-weight="700">1.0% · raised in 2024</text>
+      <rect x="360" y="140" width="533" height="74" rx="6" fill="#8e2f3b"/><text x="911" y="187" fill="#f3eeee" font-size="26" font-weight="700">0.8% · Issue 7, 2020</text>
+      <rect x="360" y="250" width="333" height="74" rx="6" fill="#8e2f3b"/><text x="711" y="297" fill="#f3eeee" font-size="26" font-weight="700">0.5% · since 1980</text>
+      <rect x="360" y="360" width="6" height="74" fill="#d0717a"/><text x="384" y="407" fill="#d0717a" font-size="26" font-weight="700">No dedicated tax · 2001 levy failed</text>
+    </svg>
+  </div>
+  <div class="src">Jacob S. Francis · GEO 378 Final Project, Fall 2026 · Ohio Revised Code 5739.023; GDRTA; WVXU (2020); Planetizen (2024); METRO Magazine (2002)</div>
+</div>
+
+<!-- 4. GEO 378: BCRTA FY2026 gap -->
+<div class="g" id="g378b">
+  <div class="kicker">GEO 378 · BCRTA FY2026 operating budget</div>
+  <h1>A $3.3 million gap between costs and revenue</h1>
+  <div class="sub">Without a local tax, BCRTA leans on federal formula dollars and one university partner. Butler County approved a $3.6 million bridge to keep service running through 2027.</div>
+  <div class="body">
+    <svg width="1408" height="560" viewBox="0 0 1408 560">
+      <!-- scale $15.0M => 1150px; x0=230 ; 1M = 76.667px -->
+      <text x="0" y="98" fill="#f3eeee" font-size="28" font-weight="700">Costs</text>
+      <rect x="230" y="50" width="1150" height="80" rx="6" fill="#3a2e31"/>
+      <text x="1360" y="102" fill="#f3eeee" font-size="26" font-weight="700" text-anchor="end">$15.0M</text>
+
+      <text x="0" y="238" fill="#f3eeee" font-size="28" font-weight="700">Revenue</text>
+      <text x="0" y="268" fill="#b3a8aa" font-size="21">$11.7M adopted</text>
+      <rect x="230" y="190" width="387.2" height="80" fill="#8e2f3b"/>
+      <rect x="617.2" y="190" width="298.2" height="80" fill="#b04a57"/>
+      <rect x="915.4" y="190" width="132.6" height="80" fill="#d0717a"/>
+      <rect x="1048" y="190" width="56.7" height="80" fill="#e8a3a9"/>
+      <rect x="1104.7" y="190" width="22.3" height="80" fill="#6d6265"/>
+      <rect x="1127" y="190" width="253" height="80" fill="none" stroke="#e8c9a0" stroke-width="3" stroke-dasharray="9 7"/>
+      <text x="1253.5" y="240" fill="#e8c9a0" font-size="26" font-weight="700" text-anchor="middle">Gap $3.3M</text>
+      <g fill="#f3eeee" font-size="24" font-weight="700">
+        <text x="250" y="240">Federal $5.05M</text><text x="637" y="240">Miami U. $3.89M</text>
+      </g>
+
+      <g font-size="22" fill="#b3a8aa">
+        <rect x="230" y="345" width="20" height="20" rx="4" fill="#8e2f3b"/><text x="262" y="362">Federal formula $5.05M</text>
+        <rect x="560" y="345" width="20" height="20" rx="4" fill="#b04a57"/><text x="592" y="362">Miami University partnership $3.89M</text>
+        <rect x="990" y="345" width="20" height="20" rx="4" fill="#d0717a"/><text x="1022" y="362">State $1.73M</text>
+        <rect x="230" y="395" width="20" height="20" rx="4" fill="#e8a3a9"/><text x="262" y="412">Fares $0.74M</text>
+        <rect x="560" y="395" width="20" height="20" rx="4" fill="#6d6265"/><text x="592" y="412">Other $0.29M</text>
+      </g>
+      <text x="230" y="490" fill="#f3eeee" font-size="25" font-weight="600">Recommendation: a voter-approved county sales tax, plus partnerships and state-level pressure.</text>
+    </svg>
+  </div>
+  <div class="src">Jacob S. Francis · GEO 378 Final Project, Fall 2026 · BCRTA Preliminary Report (2026); BCRTA (2026); Ohio LSC Redbook (2025)</div>
+</div>
+
+<svg width="0" height="0"></svg>
+</body></html>
