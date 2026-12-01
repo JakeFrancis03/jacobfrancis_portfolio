@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}{{ py.title }} | {{ site.name }}{% endblock %}
+{% block head %}<link rel="stylesheet" href="assets/css/code.css">{% endblock %}
+{% block main %}
+<section class="page-head"><h1>{{ py.title }}</h1><p class="lead">{{ py.intro }}</p></section>
+{% for grp in py.groups %}
+<section class="group">
+  <h2>{{ grp.heading }}</h2>
+  {% for s in grp.scripts %}
+  <details class="script">
+    <summary><span class="s-title">{{ s.title }}</span><code>{{ s.file }}</code><span class="s-desc">{{ s.desc }}</span></summary>
+    <p class="s-actions"><a href="assets/python/{{ s.file }}" download>Download .py</a> &middot; {{ s.lines }} lines</p>
+    {{ s.html | safe }}
+  </details>
+  {% endfor %}
+</section>
+{% endfor %}
+{% include "more.html" %}
+{% endblock %}

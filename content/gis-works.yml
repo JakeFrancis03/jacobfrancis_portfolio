@@ -1,0 +1,24 @@
+title: ArcGIS & QGIS Works
+intro: A collection of the maps, layouts, applications, layers, and databases created in ArcGIS Pro, ArcGIS Online, and QGIS during my time at Miami University.
+groups:
+  - heading: Miami University - GEO 451 - Adv. Urban Planning
+    note: Created Fall 2025
+    items:
+      - { src: GIS_GEO451_ChestnutSt_ConceptPlan.jpg, caption: "Conceptual plan made for the BCRTA for their new $28.5 million facility that connects the regional transit authority to Amtrak, further supporting RTA service and connecting to the social fabric of Oxford, OH." }
+  - heading: Esri MOOC - Climate Action Course
+    note: Created Spring 2026
+    items:
+      - { src: GIS_EsriMOOC_CoralReef_Dashboard.jpg, caption: "Interactive dashboard displaying current coral reef bleaching conditions around the world using data from NOAA's Coral Reef Watch program." }
+  - heading: Miami University - GEO 441 - ArcGIS Pro
+    note: Created Fall 2025
+    items:
+      - { src: GIS_GEO441_OldYoungCounties_Bivariate.jpg, caption: "Bivariate map of the highest-population U.S. counties with the highest age index between old and young populations." }
+      - { src: GIS_GEO441_MaconCounty_SoilFertility.jpg, caption: "Soil fertility by soil type in Macon County, N.C." }
+      - { src: GIS_GEO441_Cholera_100mBuffer.jpg, caption: "Symbolized count of cholera fatalities with a 100 m buffer around each source well (John Snow)." }
+      - { src: GIS_GEO441_Cholera_HeatMap.jpg, caption: "Heat map of cholera fatalities (John Snow)." }
+  - heading: Miami University - GEO 242 - QGIS - Mapping a Changing World
+    items:
+      - { src: GIS_GEO242_AgeIndex_Choropleth.jpg, caption: "Choropleth map showing the age index of U.S. counties." }
+      - { src: GIS_GEO242_Oxford_ParcelSlope.jpg, caption: "Slope of Oxford, OH parcels by degree." }
+      - { src: GIS_GEO242_Oxford_DEM.jpg, caption: "Digital elevation model of Oxford, OH." }
+      - { src: GIS_GEO242_Soho_Bivariate.jpg, caption: "Bivariate pump buffer by cholera deaths map of Soho, London." }

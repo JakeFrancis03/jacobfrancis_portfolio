@@ -1,0 +1,14 @@
+title: Python Scripts
+intro: Python scripts written for GEO 443 - Python Programming at Miami University (Spring 2026), ranging from ArcPy geoprocessing workflows to Python fundamentals. The geoprocessing scripts require ArcGIS Pro and its bundled arcpy package.
+groups:
+  - heading: ArcPy / Geoprocessing
+    scripts:
+      - { file: franci14_OxfordQueryScript.py, title: "Attribute and Spatial Selection - Oxford, OH", desc: "Selects residential buildings from Ohio LBRS address data by attribute, narrows the selection to buildings within the Oxford city limits after checking that both datasets share a spatial reference, and exports the result to a new shapefile." }
+      - { file: franci14_Wifi_PointsInsertCursor_script.py, title: "Insert Cursor Data Appending - NYC Wi-Fi Hotspots", desc: "Creates a file geodatabase and point feature class (WGS 84), then uses an InsertCursor to build point geometry and attributes from a text file." }
+      - { file: franci14_GPArcPy_Assignment.py, title: "Buffer and Clip Spatial Analysis - Grand River, OH", desc: "Buffers the Grand River by 300 m, clips Lake County land cover to the buffer, and summarizes land-use area by type with Summary Statistics." }
+      - { file: franci14_Buffer_Clip_ToolChain.py, title: "Buffer and Clip Tool Chain", desc: "Buffers parks by 500 ft and clips the hospitals that fall within that buffer." }
+  - heading: Python Fundamentals
+    scripts:
+      - { file: input_little_calculator.py, title: "Input Calculator", desc: "Takes user input and returns the square of each number, demonstrating two methods of integer conversion." }
+      - { file: franci14_TeamCheer.py, title: "Loop and Function - Team Cheer", desc: "Uses a for loop and string methods to spell out a cheer for the user's favorite team." }
+      - { file: franci14_MyDoublesGameFunctions.py, title: "Functions - Doubles Number Game", desc: "Uses user-defined functions with return values to play a number-doubling game." }

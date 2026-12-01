@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}{{ g.title }} | {{ site.name }}{% endblock %}
+{% block main %}
+<section class="page-head"><h1>{{ g.title }}</h1><p class="lead">{{ g.intro }}</p></section>
+{% for grp in g.groups %}
+<section class="group">
+  <h2>{{ grp.heading }}</h2>{% if grp.note %}<p class="note">{{ grp.note }}</p>{% endif %}
+  <div class="gallery two">
+    {% for it in grp["items"] %}
+    <figure><a href="assets/img/{{ it.src }}" data-lightbox><img src="assets/img/{{ it.src }}" alt="{{ it.caption }}" loading="lazy"></a><figcaption>{{ it.caption }}</figcaption></figure>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+{% include "more.html" %}
+{% endblock %}

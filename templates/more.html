@@ -1,0 +1,4 @@
+<section class="more">
+  <h2>You may also like</h2>
+  {% set tiles = academic | rejectattr('href', 'equalto', page_path) | list %}{% include "tiles.html" %}
+</section>

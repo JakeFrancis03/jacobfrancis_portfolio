@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block bodyclass %}home{% endblock %}
+{% block header %}{% endblock %}
+{% block main %}
+<section class="hero">
+  <div class="hero-text">
+    <h1>{{ site.name }}</h1>
+    <p class="tagline">{{ site.tagline }}</p>
+    <p class="subtitle">{{ site.subtitle }}</p>
+    <nav class="pill-stack">
+      {% for item in site.nav if item.label != 'Home' %}
+      <a class="pill" href="{{ item.href }}"{% if item.href.endswith('.pdf') %} target="_blank"{% endif %}>{{ item.label }}</a>
+      {% endfor %}
+    </nav>
+    {% include "social.html" %}
+  </div>
+  <div class="hero-photo" style="background-image:url('assets/img/{{ site.headshot }}')" role="img" aria-label="Portrait of {{ site.full_name }}"></div>
+</section>
+{% endblock %}
+{% block footer %}{% endblock %}

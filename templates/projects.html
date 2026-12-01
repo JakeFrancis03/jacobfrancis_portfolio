@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Projects & Professional Work | {{ site.name }}{% endblock %}
+{% block main %}
+<section class="page-head">
+  <h1>Projects &amp; Professional Work</h1>
+  <p class="lead accent">Projects from my internships, jobs, and academic courses. Each project links to its full documents; further professional work is listed below the projects.</p>
+</section>
+<section class="card-grid">
+  {% for p in projects %}
+  <a class="card" href="projects/{{ p.slug }}.html">
+    <div class="card-img"><img src="assets/img/{{ p.cover }}" alt="{{ p.title }}" loading="lazy"></div>
+    <div class="card-body">
+      <h2>{{ p.title }}</h2>
+      <p class="meta">{{ p.org }}<br>{{ p.role }}</p>
+      <p class="excerpt">{{ p.excerpt | truncate(220) }}</p>
+    </div>
+  </a>
+  {% endfor %}
+</section>
+<section class="center more-links">
+  <a class="pill" href="https://drive.google.com/drive/folders/1eG08UZ3E9qPgG0Og-_Crg31EAAqL70o8?usp=drive_link" target="_blank" rel="noopener">Other Related Professional Work</a>
+</section>
+{% endblock %}

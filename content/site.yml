@@ -1,0 +1,22 @@
+# Site-wide settings. Edit these and the whole site updates on the next build.
+name: Jacob Francis
+full_name: Jacob S. Francis
+tagline: "| GIS | Urban Planning | Data Analytics |"
+subtitle: GIS and Planning Portfolio
+url: https://portfolio.jacobfrancis.com
+description: GIS, urban planning, and data analytics portfolio of Jacob S. Francis, Miami University.
+headshot: headshot.jpg
+resume: assets/docs/Jacob.Francis.Resume.pdf
+email: jfrancy03@jsfrancis.com
+linkedin: https://www.linkedin.com/in/jacob-francis-46b7422b3/
+github: https://github.com/JakeFrancis03?tab=repositories
+storymap: https://arcg.is/04PCq40
+
+# Top navigation, in order. Each item points at a page slug or a full URL.
+nav:
+  - { label: Home, href: index.html }
+  - { label: About Me, href: about.html }
+  - { label: Projects & Professional Work, href: projects.html }
+  - { label: Academic Work, href: academic.html }
+  - { label: Certs & Courses, href: certs.html }
+  - { label: Resume, href: assets/docs/Jacob.Francis.Resume.pdf }

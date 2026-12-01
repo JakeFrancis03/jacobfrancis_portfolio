@@ -1,0 +1,30 @@
+// Mobile menu
+document.querySelector('.menu-toggle')?.addEventListener('click', (e) => {
+  const open = document.body.classList.toggle('nav-open');
+  e.currentTarget.setAttribute('aria-expanded', open);
+});
+
+// Back-to-top button
+const toTop = document.querySelector('.to-top');
+if (toTop) {
+  const onScroll = () => toTop.classList.toggle('show', window.scrollY > 600);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  toTop.addEventListener('click', (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+}
+
+// Lightbox for images marked data-lightbox
+const box = document.querySelector('.lightbox');
+if (box) {
+  const img = box.querySelector('img'), cap = box.querySelector('p');
+  const close = () => { box.hidden = true; img.src = ''; };
+  document.querySelectorAll('a[data-lightbox]').forEach((a) => a.addEventListener('click', (e) => {
+    e.preventDefault();
+    img.src = a.href;
+    const inner = a.querySelector('img');
+    img.alt = inner ? inner.alt : '';
+    cap.textContent = a.closest('figure')?.querySelector('figcaption')?.textContent || '';
+    box.hidden = false;
+  }));
+  box.addEventListener('click', (e) => { if (e.target !== img) close(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+}
