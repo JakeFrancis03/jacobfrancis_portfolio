@@ -15,6 +15,12 @@ GISci is the theoretical foundation for all spatially driven technologies, such 
 | GEO 242 | QGIS and Cartographic Tools |
 | IMS 259 | Adobe Creative Cloud Suite |
 
+## Miami University Courses
+
+Every course I have taken at Miami University. Courses marked with a semester are in progress or upcoming.
+
+<!-- courses -->
+
 ## Microsoft PL-300 - Power BI Data Analyst
 
 A course- and exam-based certification covering how to collect, manipulate, organize, and visualize data in Microsoft Power BI.

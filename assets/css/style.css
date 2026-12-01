@@ -267,7 +267,6 @@ figcaption { color: var(--muted); font-size: .9rem; margin-top: .65rem; line-hei
   .pager .next { text-align: left; }
   .script summary { padding-right: 1.3rem; }
   .script summary::after { position: static; display: inline-block; margin-top: .7rem; }
-  .prose td:first-child { white-space: normal; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 
@@ -284,3 +283,25 @@ figcaption { color: var(--muted); font-size: .9rem; margin-top: .65rem; line-hei
 .gallery > figure:first-child:nth-last-child(odd):not(:only-child) { grid-column: 1 / -1; }
 .section:not(.alt) .exp-grid .timeline > li { background: var(--surface); }
 .section.alt .tile { background: var(--bg); }
+
+/* Course table */
+.course-tools { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 1.2rem 0 .8rem; }
+.course-search { flex: 1; min-width: 220px; height: 44px; padding: 0 .9rem; font: 16px var(--body); color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.course-search::placeholder { color: var(--muted); }
+.course-search:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.table-wrap { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.prose table.courses { margin: 0; border: 0; border-radius: 0; font-size: .92rem; }
+.courses td { vertical-align: top; color: #d6cfd0; }
+.courses td:nth-child(2) { color: #fff; font-weight: 500; min-width: 13rem; }
+.courses tbody tr:nth-child(even) td { background: rgba(255,255,255,.015); }
+.courses tbody tr:hover td { background: var(--surface); }
+.courses tr[hidden] { display: none; }
+.term { display: inline-block; margin-left: .35rem; padding: .05rem .45rem; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-size: .72rem; font-weight: 600; white-space: nowrap; vertical-align: .1em; }
+@media (max-width: 680px) {
+  .courses thead { display: none; }
+  .courses tr { display: grid; padding: .7rem 1rem; border-bottom: 1px solid var(--line); }
+  .courses td { display: block; border: 0; padding: .1rem 0; }
+  .courses td:nth-child(2) { min-width: 0; }
+  .courses td:nth-child(3) { color: var(--muted); font-size: .88rem; }
+  .courses tbody tr:nth-child(even) td { background: none; }
+}

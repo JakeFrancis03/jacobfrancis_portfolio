@@ -1,0 +1,14 @@
+<div class="course-tools">
+  <input type="search" class="course-search" placeholder="Search courses (e.g. GEO, planning, GIS)" aria-label="Search courses">
+  <span class="muted small course-count">{{ courses|length }} courses</span>
+</div>
+<div class="table-wrap">
+<table class="courses">
+  <thead><tr><th>Class</th><th>Topic</th><th>Description</th></tr></thead>
+  <tbody>
+  {% for c in courses %}
+    <tr><td data-l="Class">{{ c.class }}</td><td data-l="Topic">{{ c.topic }}{% if c.term %} <span class="term">{{ c.term }}</span>{% endif %}</td><td data-l="Description">{{ c.desc }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>

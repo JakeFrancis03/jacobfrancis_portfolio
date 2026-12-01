@@ -1,0 +1,38 @@
+# Miami University courses, shown on the Certs & Courses page (sorted by class code automatically).
+# Add a `term:` to tag a current or upcoming course, e.g. term: Spring 2027
+- { class: ART 187, topic: "Art & Society: Prehist. to Med", desc: "A history of art focusing on the cultural impact of visual works from prehistoric times to the Middle Ages." }
+- { class: BIO 161, topic: Principles of Human Physiology, desc: "An investigation of the biological functions and systems of the human body." }
+- { class: CHM 141, topic: College Chemistry, desc: "An introductory course covering fundamental chemical principles and theory." }
+- { class: CHM 144, topic: College Chemistry Laboratory, desc: "Practical, hands-on application of chemistry concepts in a lab setting." }
+- { class: CIT 231, topic: HIT Around the World, desc: "Explores Healthcare Information Technology (HIT) from a global, comparative perspective." }
+- { class: ENG 111, topic: Composition and Rhetoric, desc: "Foundational writing course focused on developing academic writing and analytical skills." }
+- { class: GEO 101, topic: "Global Forces, Local Diversity", desc: "Examines how global economic and social trends impact local communities and cultures." }
+- { class: GEO 122, topic: Geographic Change, desc: "Introductory course on geographic environments and natural processes." }
+- { class: GEO 201, topic: Geography of Urban Diversity, desc: "Explores the spatial distribution of different populations and cultures within urban environments." }
+- { class: GEO 211, topic: Global Sustainable Futures, desc: "Focuses on environmental sustainability and strategies for long-term global resource management." }
+- { class: GEO 242, topic: Mapping a Changing World, desc: "An introduction to cartography and the use of maps to visualize global shifts." }
+- { class: GEO 352, topic: Urban Renewal, desc: "Advanced writing course that analyzed urban renewal policy and social characteristics." }
+- { class: GEO 378, topic: Political Geographies, desc: "Examines how power, territory, and scale shape places and conflicts, from the local to the global.", term: Fall 2026 }
+- { class: GEO 426, topic: Watershed Management, desc: "Examines watershed environments and how to successfully manage these systems." }
+- { class: GEO 441, topic: Geographic Information Systems, desc: "Technical training in using software (GIS) to analyze and display spatial data." }
+- { class: GEO 442, topic: Advanced GIS, desc: "Advanced geoprocessing, network analysis, and spatial modeling in ArcGIS Pro.", term: Fall 2026 }
+- { class: GEO 443, topic: Python Programming, desc: "Python programming for ArcGIS using the ArcPy module." }
+- { class: GEO 451, topic: Urban & Regional Planning, desc: "Studies the theory and practice of designing and managing land use in communities." }
+- { class: GEO 454, topic: Urban Geography, desc: "A senior-level study of the spatial organization, development, and social dynamics of cities." }
+- { class: GEO 493, topic: Urban Field Experience, desc: "Urban & Regional Planning capstone built around Chicago field study and an independent research report.", term: Fall 2026 }
+- { class: HST 197, topic: World History to 1500, desc: "A global survey of historical developments, civilizations, and interactions up to the year 1500." }
+- { class: IMS 259, topic: Art and Digital Tools I, desc: "Introductory course on using digital software and technology for creative artistic production." }
+- { class: KNH 102, topic: "Food, Nutrition & Health", desc: "Explores the relationship between dietary choices, nutritional science, and overall physical health." }
+- { class: KNH 184, topic: "Motor Skill Lrng & Performance", desc: "Studies the processes involved in acquiring and perfecting physical movement and motor skills." }
+- { class: KNH 188, topic: Physical Activity and Health, desc: "Examines the role of exercise and movement in maintaining wellness and preventing disease." }
+- { class: AAA 201, topic: Intro to Asian/Asian American Studies, desc: "An interdisciplinary introduction to the histories, cultures, and experiences of Asian Americans.", term: Fall 2026 }
+- { class: LAS 215, topic: Latin America in the United States, desc: "Explores Latin American and Latine communities, migration, and politics in the United States.", term: Fall 2026 }
+- { class: MTH 125, topic: Precalculus, desc: "Advanced algebra and trigonometry concepts designed to prepare students for calculus." }
+- { class: POL 241, topic: American Political System, desc: "A study of the structures, functions, and dynamics of the United States government." }
+- { class: POL 261, topic: Public Administration, desc: "Introduction to the management and implementation of public policy and government programs." }
+- { class: PSY 111, topic: Introduction to Psychology, desc: "A broad survey of the scientific study of human behavior and mental processes." }
+- { class: PSY 112, topic: Foundational Experiences, desc: "An introductory seminar on foundational experiences in psychology." }
+- { class: SLM 225, topic: Ethics in Sport, desc: "Explores moral dilemmas, fair play, and ethical frameworks within the sports industry." }
+- { class: SOC 201, topic: Social Problems, desc: "Analysis of contemporary social issues and the structures that contribute to them." }
+- { class: STA 261, topic: Statistics, desc: "Statistical methods for data analysis, including probability, inference, and distribution." }
+- { class: UNV 101, topic: I Am Miami, desc: "A first-year seminar designed to help students transition to university life and campus culture." }
