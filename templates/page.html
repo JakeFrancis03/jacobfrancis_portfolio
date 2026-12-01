@@ -1,8 +1,9 @@
 {% extends "base.html" %}
 {% block title %}{{ page.title }} | {{ site.name }}{% endblock %}
 {% block main %}
-<section class="page-head"><h1>{{ page.title }}</h1>{% if page.intro %}<p class="lead">{{ page.intro }}</p>{% endif %}</section>
-{% if page.buttons %}<p class="center links">{% for b in page.buttons %}<a class="pill" href="{{ b.url }}" target="_blank" rel="noopener">{{ b.label }}</a> {% endfor %}</p>{% endif %}
-<div class="prose">{{ page.body | safe }}</div>
+<section class="page-head wrap">{% if more %}<p class="crumb"><a href="academic.html">&larr; Academic Work</a></p>{% endif %}<h1>{{ page.title }}</h1>{% if page.intro %}<p class="lead">{{ page.intro }}</p>{% endif %}
+{% if page.buttons %}<div class="btn-row">{% for b in page.buttons %}<a class="btn small" href="{{ b.url }}" target="_blank" rel="noopener">{{ b.label }} {{ icon('ext') }}</a>{% endfor %}</div>{% endif %}
+</section>
+<div class="wrap narrow prose">{{ page.body | safe }}</div>
 {% if more %}{% include "more.html" %}{% endif %}
 {% endblock %}

@@ -2,6 +2,8 @@
 title: Transit Ridership Analysis - Oxford, OH
 org: BCRTA
 role: GIS Specialist
+year: Spring 2026
+tools: Microsoft Excel, ArcGIS Pro, ArcGIS Online, field data collection
 category: professional
 cover: Projects_TransitRidership_Abstract.jpg
 images:

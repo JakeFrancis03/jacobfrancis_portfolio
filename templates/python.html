@@ -2,14 +2,14 @@
 {% block title %}{{ py.title }} | {{ site.name }}{% endblock %}
 {% block head %}<link rel="stylesheet" href="assets/css/code.css">{% endblock %}
 {% block main %}
-<section class="page-head"><h1>{{ py.title }}</h1><p class="lead">{{ py.intro }}</p></section>
+<section class="page-head wrap"><p class="crumb"><a href="academic.html">&larr; Academic Work</a></p><h1>{{ py.title }}</h1><p class="lead">{{ py.intro }}</p></section>
 {% for grp in py.groups %}
-<section class="group">
-  <h2>{{ grp.heading }}</h2>
+<section class="wrap group narrow">
+  <div class="group-head"><h2>{{ grp.heading }}</h2></div>
   {% for s in grp.scripts %}
   <details class="script">
-    <summary><span class="s-title">{{ s.title }}</span><code>{{ s.file }}</code><span class="s-desc">{{ s.desc }}</span></summary>
-    <p class="s-actions"><a href="assets/python/{{ s.file }}" download>Download .py</a> &middot; {{ s.lines }} lines</p>
+    <summary><span class="s-title">{{ s.title }}</span><code>{{ s.file }} · {{ s.lines }} lines</code><span class="s-desc">{{ s.desc }}</span></summary>
+    <p class="s-actions"><a href="assets/python/{{ s.file }}" download>{{ icon('down') }} Download .py</a></p>
     {{ s.html | safe }}
   </details>
   {% endfor %}

@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 {% block title %}Academic Work | {{ site.name }}{% endblock %}
 {% block main %}
-<section class="page-head">
+<section class="page-head wrap">
   <h1>Academic Work</h1>
-  <p class="lead">Select a collection below to view academic work from my time at Miami University.</p>
+  <p class="lead">Coursework from Miami University's Urban & Regional Planning, Geography, and GISci programs. Capstone and final projects are on the <a href="projects.html">Projects</a> page.</p>
 </section>
-{% set tiles = academic %}{% include "tiles.html" %}
+<section class="wrap">{% set tiles = academic %}{% include "tiles.html" %}</section>
 {% endblock %}

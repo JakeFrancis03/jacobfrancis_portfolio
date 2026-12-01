@@ -1,0 +1,13 @@
+<a class="card" href="{{ root }}projects/{{ p.slug }}.html" data-cat="{{ p.category }}" data-year="{{ p.year }}">
+  <div class="card-img{% if not p.cover %} gen{% endif %}">
+    {% if p.cover %}<img src="{{ root }}assets/img/{{ p.cover }}" alt="" loading="lazy">
+    {% else %}{% include "topo.html" %}<span class="gen-label">{{ p.cover_label or p.org }}</span>{% endif %}
+    <span class="tag">{{ p.year }}</span>
+  </div>
+  <div class="card-body">
+    <p class="kicker">{{ p.org }} · {{ p.role }}</p>
+    <h3>{{ p.title }}</h3>
+    <p class="excerpt">{{ p.excerpt | truncate(150) }}</p>
+    <span class="more-link">View project {{ icon('arrow') }}</span>
+  </div>
+</a>

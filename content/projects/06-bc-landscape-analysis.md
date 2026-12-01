@@ -2,6 +2,8 @@
 title: Butler County Landscape Analysis
 org: BCRTA
 role: GIS Specialist
+year: 2026
+tools: ArcGIS Online, hosted feature layers, ArcGIS Dashboards
 category: professional
 cover: Projects_BCLandscape_Map.jpg
 images:

@@ -1,9 +1,10 @@
 <div class="tiles">
   {% for t in tiles %}
-  <a class="tile {{ t.tile }}" href="{{ t.href }}">
-    {% if t.icon %}<img src="assets/img/{{ t.icon }}" alt="">{% endif %}
-    <span class="tile-title">{{ t.title }}</span>
-    {% if not t.icon %}<span class="tile-sub">{{ site.full_name }}</span>{% endif %}
+  <a class="tile" href="{{ t.href }}">
+    <span class="tile-ico">{{ icon(t.icon) }}</span>
+    <h3>{{ t.title }}</h3>
+    <p class="muted">{{ t.desc }}</p>
+    <span class="tile-foot"><span>{{ t.count }}</span>{{ icon('arrow') }}</span>
   </a>
   {% endfor %}
 </div>

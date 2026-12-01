@@ -2,6 +2,7 @@
 title: Waterfront Development Plan
 org: Miami University
 role: GEO 454 - Sustainable World
+year: Spring 2026
 category: academic
 cover: Projects_Waterfront_Cover.jpg
 images:

@@ -95,6 +95,7 @@ def build():
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
     env.globals.update(site=site)
+    env.globals["icon"] = env.get_template("icons.html").module.icon
 
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -124,15 +125,21 @@ def build():
             check_img(src, f.name)
         pages[f.stem] = dict(meta, body=body)
 
+    n_maps = sum(len(g["items"]) for g in gis["groups"])
+    n_py = sum(len(g["scripts"]) for g in python["groups"])
     academic = [
-        dict(title="ArcGIS & QGIS Works", href="gis-works.html", tile="tile-gis", icon="Icon_ArcGISPro.jpg"),
-        dict(title="Writings & Reports", href="writings.html", tile="tile-writing"),
-        dict(title="Python Scripts", href="python.html", tile="tile-python"),
-        dict(title="Misc. Academic Work", href="misc.html", tile="tile-misc"),
+        dict(title="ArcGIS & QGIS Works", href="gis-works.html", icon="map", count=f"{n_maps} maps & apps",
+             desc="Cartography, spatial analysis, and dashboards from GIS coursework and Esri MOOCs.", thumb="GIS_GEO441_Cholera_HeatMap.jpg"),
+        dict(title="Writings & Reports", href="writings.html", icon="doc", count="Précis & course reports",
+             desc="Written work on urban renewal, housing policy, and planning history.", thumb=None),
+        dict(title="Python Scripts", href="python.html", icon="code", count=f"{n_py} scripts",
+             desc="ArcPy geoprocessing workflows and Python fundamentals from GEO 443.", thumb=None),
+        dict(title="Misc. Academic Work", href="misc.html", icon="grid", count="Design & statistics",
+             desc="Adobe Creative Cloud design work, a GIS tutorial video, and STA 261.", thumb="Misc_IMS259_Design_1.jpg"),
     ]
     env.globals.update(academic=academic)
 
-    render("home.html", "index.html")
+    render("home.html", "index.html", projects=projects)
     render("projects.html", "projects.html", projects=projects)
     for p in projects:
         render("project.html", f"projects/{p['slug']}.html", p=p)

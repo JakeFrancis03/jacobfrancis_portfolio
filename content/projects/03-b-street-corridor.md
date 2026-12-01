@@ -2,6 +2,7 @@
 title: South B Street Corridor Redevelopment
 org: Miami University
 role: GEO 459A - ReDEVHC
+year: Spring 2026
 category: academic
 cover: Projects_BStreet_Rendering.jpg
 images:

@@ -3,7 +3,9 @@ name: Jacob Francis
 full_name: Jacob S. Francis
 tagline: "| GIS | Urban Planning | Data Analytics |"
 subtitle: GIS and Planning Portfolio
-url: https://portfolio.jacobfrancis.com
+role: GIS specialist and transit planner
+bio: Urban & Regional Planning and Geography & Sustainability student at Miami University (GISci Certificate, May 2027). I use GIS, data, and field work to make transit and land-use decisions clearer, from ridership studies and parking inventories to corridor plans and dashboards.
+url: https://portfolio.jsfrancis.com
 description: GIS, urban planning, and data analytics portfolio of Jacob S. Francis, Miami University.
 headshot: headshot.jpg
 resume: assets/docs/Jacob.Francis.Resume.pdf
@@ -12,11 +14,18 @@ linkedin: https://www.linkedin.com/in/jacob-francis-46b7422b3/
 github: https://github.com/JakeFrancis03?tab=repositories
 storymap: https://arcg.is/04PCq40
 
+# Shown on the home page
+experience:
+  - { org: Arcadis Consulting, role: Transportation Engineering Intern, when: May 2026 - Present }
+  - { org: Miami University, role: "Teaching Assistant, GEO 441 & GEO 451", when: Nov 2025 - Present }
+  - { org: Butler County Regional Transit Authority, role: Transit Planning Intern, when: Jan - Aug 2026 }
+  - { org: City of Hamilton Planning Department, role: Planning & Zoning Intern, when: May - Aug 2025 }
+skills: [ArcGIS Pro, ArcGIS Online, ArcPy, QGIS, Python, SQL, Power BI, Excel, AutoCAD, Adobe Creative Cloud, Remote sensing, Spatial analysis]
+
 # Top navigation, in order. Each item points at a page slug or a full URL.
 nav:
-  - { label: Home, href: index.html }
-  - { label: About Me, href: about.html }
-  - { label: Projects & Professional Work, href: projects.html }
+  - { label: About, href: about.html }
+  - { label: Projects, href: projects.html }
   - { label: Academic Work, href: academic.html }
   - { label: Certs & Courses, href: certs.html }
   - { label: Resume, href: assets/docs/Jacob.Francis.Resume.pdf }

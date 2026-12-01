@@ -1,20 +1,48 @@
 {% extends "base.html" %}
 {% block bodyclass %}home{% endblock %}
-{% block header %}{% endblock %}
 {% block main %}
 <section class="hero">
-  <div class="hero-text">
-    <h1>{{ site.name }}</h1>
-    <p class="tagline">{{ site.tagline }}</p>
-    <p class="subtitle">{{ site.subtitle }}</p>
-    <nav class="pill-stack">
-      {% for item in site.nav if item.label != 'Home' %}
-      <a class="pill" href="{{ item.href }}"{% if item.href.endswith('.pdf') %} target="_blank"{% endif %}>{{ item.label }}</a>
-      {% endfor %}
-    </nav>
-    {% include "social.html" %}
+  {% include "topo.html" %}
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tagline">{{ site.tagline | replace('|', '') | trim | replace('  ', ' · ') }}</p>
+      <h1>{{ site.name }}</h1>
+      <p class="hero-role">{{ site.role }}</p>
+      <p class="hero-bio">{{ site.bio }}</p>
+      <div class="actions">
+        <a class="btn primary" href="projects.html">View projects {{ icon('arrow') }}</a>
+        <a class="btn" href="{{ site.resume }}" target="_blank">Resume {{ icon('down') }}</a>
+      </div>
+      {% include "social.html" %}
+    </div>
+    <figure class="hero-photo"><img src="assets/img/{{ site.headshot }}" alt="Portrait of {{ site.full_name }}"></figure>
   </div>
-  <div class="hero-photo" style="background-image:url('assets/img/{{ site.headshot }}')" role="img" aria-label="Portrait of {{ site.full_name }}"></div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>Recent work</h2><a class="link" href="projects.html">All projects {{ icon('arrow') }}</a></div>
+    <div class="card-grid three">{% for p in projects[:3] %}{% include "card.html" %}{% endfor %}</div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap split">
+    <div>
+      <h2>Experience</h2>
+      <ol class="timeline">
+        {% for e in site.experience %}<li><span class="when">{{ e.when }}</span><strong>{{ e.org }}</strong><span class="muted">{{ e.role }}</span></li>{% endfor %}
+      </ol>
+      <a class="link" href="about.html">More about me {{ icon('arrow') }}</a>
+    </div>
+    <div>
+      <h2>Tools</h2>
+      <ul class="chips">{% for s in site.skills %}<li>{{ s }}</li>{% endfor %}</ul>
+      <h2 class="mt">Academic work</h2>
+      <ul class="mini-list">
+        {% for t in academic %}<li><a href="{{ t.href }}">{{ icon(t.icon) }}<span><strong>{{ t.title }}</strong><span class="muted">{{ t.count }}</span></span></a></li>{% endfor %}
+      </ul>
+    </div>
+  </div>
 </section>
 {% endblock %}
-{% block footer %}{% endblock %}

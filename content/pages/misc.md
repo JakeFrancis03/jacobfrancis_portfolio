@@ -19,4 +19,4 @@ Instructional video made in my IMS 259 course, which went through the entire Ado
 
 ## STA 261 - Statistical Analysis
 
-<p><a class="pill" href="https://drive.google.com/drive/folders/1v6KG6He54BwmwtbVK7qeOstr57SGdSuw?usp=drive_link" target="_blank" rel="noopener">STA 261 Works</a></p>
+<p><a class="btn" href="https://drive.google.com/drive/folders/1v6KG6He54BwmwtbVK7qeOstr57SGdSuw?usp=drive_link" target="_blank" rel="noopener">STA 261 Works</a></p>

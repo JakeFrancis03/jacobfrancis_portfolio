@@ -28,3 +28,13 @@ if (box) {
   box.addEventListener('click', (e) => { if (e.target !== img) close(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
 }
+
+// Project filters
+const chips = document.querySelectorAll('.filters .chip');
+chips.forEach((chip) => chip.addEventListener('click', () => {
+  chips.forEach((c) => c.classList.toggle('on', c === chip));
+  const f = chip.dataset.filter;
+  document.querySelectorAll('.card-grid .card').forEach((card) => {
+    card.hidden = f !== 'all' && card.dataset.cat !== f;
+  });
+}));

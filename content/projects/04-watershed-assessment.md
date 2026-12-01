@@ -2,6 +2,7 @@
 title: Watershed Assessment
 org: Miami University
 role: GEO 426 - Watershed Management
+year: Spring 2026
 category: academic
 cover: Projects_Watershed_StudyArea.jpg
 images:

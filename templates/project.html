@@ -1,24 +1,36 @@
 {% extends "base.html" %}
 {% block title %}{{ p.title }} | {{ site.name }}{% endblock %}
 {% block description %}{{ p.excerpt | truncate(155) }}{% endblock %}
-{% block ogimage %}{{ p.cover }}{% endblock %}
+{% block ogimage %}{{ p.cover or site.headshot }}{% endblock %}
 {% block main %}
-<article class="project">
-  <header class="page-head">
-    <p class="crumb"><a href="{{ root }}projects.html">&larr; Projects &amp; Professional Work</a></p>
-    <h1>{{ p.title }}</h1>
-    <p class="meta">{{ p.org }} &middot; {{ p.role }}</p>
-  </header>
-  <div class="prose">{{ p.body | safe }}</div>
-  {% if p.links %}<p class="center links">{% for l in p.links %}<a class="pill" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a> {% endfor %}</p>{% endif %}
-  <div class="gallery two">
+<article class="wrap project">
+  <p class="crumb"><a href="{{ root }}projects.html">&larr; All projects</a></p>
+  <div class="project-grid">
+    <div>
+      <p class="kicker">{{ p.category | title }} · {{ p.year }}</p>
+      <h1>{{ p.title }}</h1>
+      <div class="prose">{{ p.body | safe }}</div>
+    </div>
+    <aside class="facts">
+      <dl>
+        <dt>Organization</dt><dd>{{ p.org }}</dd>
+        <dt>Role / course</dt><dd>{{ p.role }}</dd>
+        <dt>When</dt><dd>{{ p.year }}</dd>
+        {% if p.tools %}<dt>Methods & tools</dt><dd>{{ p.tools }}</dd>{% endif %}
+      </dl>
+      {% for l in p.links %}<a class="btn block" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }} {{ icon('ext') }}</a>{% endfor %}
+    </aside>
+  </div>
+  {% if p.images %}
+  <div class="gallery">
     {% for im in p.images %}
     <figure><a href="{{ root }}assets/img/{{ im.src }}" data-lightbox><img src="{{ root }}assets/img/{{ im.src }}" alt="{{ im.caption }}" loading="lazy"></a><figcaption>{{ im.caption }}</figcaption></figure>
     {% endfor %}
   </div>
+  {% endif %}
   <nav class="pager">
-    {% if p.prev %}<a href="{{ p.prev.slug }}.html">&larr; {{ p.prev.title }}</a>{% else %}<span></span>{% endif %}
-    {% if p.next %}<a href="{{ p.next.slug }}.html">{{ p.next.title }} &rarr;</a>{% endif %}
+    {% if p.prev %}<a href="{{ p.prev.slug }}.html"><span class="muted small">Previous</span>{{ p.prev.title }}</a>{% else %}<span></span>{% endif %}
+    {% if p.next %}<a class="next" href="{{ p.next.slug }}.html"><span class="muted small">Next</span>{{ p.next.title }}</a>{% endif %}
   </nav>
 </article>
 {% endblock %}

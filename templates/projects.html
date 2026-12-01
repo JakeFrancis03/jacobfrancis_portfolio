@@ -1,23 +1,20 @@
 {% extends "base.html" %}
 {% block title %}Projects & Professional Work | {{ site.name }}{% endblock %}
 {% block main %}
-<section class="page-head">
+<section class="page-head wrap">
   <h1>Projects &amp; Professional Work</h1>
-  <p class="lead accent">Projects from my internships, jobs, and academic courses. Each project links to its full documents; further professional work is listed below the projects.</p>
+  <p class="lead">Work from internships, jobs, and courses. Each project links to its full documents.</p>
+  <div class="filters" role="toolbar" aria-label="Filter projects">
+    <button class="chip on" data-filter="all">All <span>{{ projects|length }}</span></button>
+    <button class="chip" data-filter="professional">Professional <span>{{ projects|selectattr('category','equalto','professional')|list|length }}</span></button>
+    <button class="chip" data-filter="academic">Academic <span>{{ projects|selectattr('category','equalto','academic')|list|length }}</span></button>
+  </div>
 </section>
-<section class="card-grid">
-  {% for p in projects %}
-  <a class="card" href="projects/{{ p.slug }}.html">
-    <div class="card-img"><img src="assets/img/{{ p.cover }}" alt="{{ p.title }}" loading="lazy"></div>
-    <div class="card-body">
-      <h2>{{ p.title }}</h2>
-      <p class="meta">{{ p.org }}<br>{{ p.role }}</p>
-      <p class="excerpt">{{ p.excerpt | truncate(220) }}</p>
-    </div>
-  </a>
-  {% endfor %}
-</section>
-<section class="center more-links">
-  <a class="pill" href="https://drive.google.com/drive/folders/1eG08UZ3E9qPgG0Og-_Crg31EAAqL70o8?usp=drive_link" target="_blank" rel="noopener">Other Related Professional Work</a>
+<section class="wrap">
+  <div class="card-grid">{% for p in projects %}{% include "card.html" %}{% endfor %}</div>
+  <div class="callout">
+    <div><h2>Other related professional work</h2><p class="muted">Additional reports, inventories, and deliverables from BCRTA and the City of Hamilton.</p></div>
+    <a class="btn" href="https://drive.google.com/drive/folders/1eG08UZ3E9qPgG0Og-_Crg31EAAqL70o8?usp=drive_link" target="_blank" rel="noopener">Open folder {{ icon('ext') }}</a>
+  </div>
 </section>
 {% endblock %}

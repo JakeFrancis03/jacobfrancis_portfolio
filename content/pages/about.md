@@ -4,7 +4,7 @@ intro: GIS specialist and planner focused on data-driven decisions for transit, 
 ---
 I am a student at Miami University (expected graduation May 2027) pursuing a B.A. in Urban & Regional Planning, a B.A. in Geography & Sustainability, and the GISci (GIS) Certificate. My work sits where planning meets data: transit ridership and operations, land-use and corridor plans, and the GIS analysis, dashboards, and scripts that support them.
 
-<p><a class="pill" href="https://arcg.is/04PCq40" target="_blank" rel="noopener">View my ArcGIS StoryMap</a> <a class="pill" href="assets/docs/Jacob.Francis.Resume.pdf" target="_blank">Resume (PDF)</a></p>
+<p><a class="btn" href="https://arcg.is/04PCq40" target="_blank" rel="noopener">View my ArcGIS StoryMap</a> <a class="btn" href="assets/docs/Jacob.Francis.Resume.pdf" target="_blank">Resume (PDF)</a></p>
 
 ## Experience
 

@@ -1,11 +1,11 @@
 {% extends "base.html" %}
 {% block title %}{{ g.title }} | {{ site.name }}{% endblock %}
 {% block main %}
-<section class="page-head"><h1>{{ g.title }}</h1><p class="lead">{{ g.intro }}</p></section>
+<section class="page-head wrap"><p class="crumb"><a href="academic.html">&larr; Academic Work</a></p><h1>{{ g.title }}</h1><p class="lead">{{ g.intro }}</p></section>
 {% for grp in g.groups %}
-<section class="group">
-  <h2>{{ grp.heading }}</h2>{% if grp.note %}<p class="note">{{ grp.note }}</p>{% endif %}
-  <div class="gallery two">
+<section class="wrap group">
+  <div class="group-head"><h2>{{ grp.heading }}</h2>{% if grp.note %}<span class="muted small">{{ grp.note }}</span>{% endif %}</div>
+  <div class="gallery">
     {% for it in grp["items"] %}
     <figure><a href="assets/img/{{ it.src }}" data-lightbox><img src="assets/img/{{ it.src }}" alt="{{ it.caption }}" loading="lazy"></a><figcaption>{{ it.caption }}</figcaption></figure>
     {% endfor %}

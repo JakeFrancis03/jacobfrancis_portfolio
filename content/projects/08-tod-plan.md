@@ -2,6 +2,8 @@
 title: Transit Oriented Development Plan
 org: Miami University
 role: GEO 451 - Urban Planning
+year: Fall 2025
+tools: ArcGIS Pro, land-use analysis
 category: academic
 cover: GIS_GEO451_ChestnutSt_ConceptPlan.jpg
 images:

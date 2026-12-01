@@ -2,6 +2,8 @@
 title: Walker Hamilton Central Business District Parking Study
 org: City of Hamilton, OH
 role: Planning Intern
+year: Summer 2025
+tools: Field data collection, parking inventory analysis
 category: professional
 cover: Projects_ParkingStudy_Cover.jpg
 images:
