@@ -19,6 +19,6 @@ At Arcadis, I work alongside project teams across a wide variety of transit and 
 
 ## Skills
 
-- **GIS & design:** ArcGIS Pro, ArcGIS Online, ArcPy, QGIS, AutoCAD, Adobe Creative Cloud
+- **GIS & design:** ArcGIS Pro, ArcGIS Online, ArcPy, QGIS, AutoCAD, Bluebeam, Adobe Creative Cloud
 - **Analysis & data:** Python, SQL, Microsoft Power BI, Excel (Power Query), Word, LLMs, remote sensing, spatial analysis, data management
 - **Certifications:** GISci (GIS) Certificate, Microsoft PL-300 Power BI Data Analyst, Esri MOOCs
