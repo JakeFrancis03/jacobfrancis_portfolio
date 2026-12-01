@@ -7,8 +7,8 @@
     <div class="hero-text">
       <p class="tagline">{{ site.tagline | replace('|', '') | trim | replace('  ', ' · ') }}</p>
       <h1>{{ site.name }}</h1>
-      <p class="hero-role">{{ site.role }}</p>
-      <p class="hero-bio">{{ site.bio }}</p>
+      {% if site.role %}<p class="hero-role">{{ site.role }}</p>{% endif %}
+      <div class="hero-bio">{% for para in site.bio %}<p>{{ para }}</p>{% endfor %}</div>
       <div class="actions">
         <a class="btn primary" href="projects.html">View projects {{ icon('arrow') }}</a>
         <a class="btn" href="{{ site.resume }}" target="_blank">Resume {{ icon('down') }}</a>
@@ -27,21 +27,20 @@
 </section>
 
 <section class="section alt">
-  <div class="wrap split">
-    <div>
-      <h2>Experience</h2>
-      <ol class="timeline">
-        {% for e in site.experience %}<li><span class="when">{{ e.when }}</span><strong>{{ e.org }}</strong><span class="muted">{{ e.role }}</span></li>{% endfor %}
-      </ol>
-      <a class="link" href="about.html">More about me {{ icon('arrow') }}</a>
-    </div>
-    <div>
-      <h2>Tools</h2>
-      <ul class="chips">{% for s in site.skills %}<li>{{ s }}</li>{% endfor %}</ul>
-      <h2 class="mt">Academic work</h2>
-      <ul class="mini-list">
-        {% for t in academic %}<li><a href="{{ t.href }}">{{ icon(t.icon) }}<span><strong>{{ t.title }}</strong><span class="muted">{{ t.count }}</span></span></a></li>{% endfor %}
-      </ul>
+  <div class="wrap">
+    <div class="section-head"><h2>Experience</h2><a class="link" href="about.html">More about me {{ icon('arrow') }}</a></div>
+    <div class="exp-grid">{% include "experience.html" %}</div>
+    <div class="home-bottom">
+      <div>
+        <h2>Tools</h2>
+        <ul class="chips">{% for s in site.skills %}<li>{{ s }}</li>{% endfor %}</ul>
+      </div>
+      <div>
+        <h2>Academic work</h2>
+        <ul class="mini-list">
+          {% for t in academic %}<li><a href="{{ t.href }}">{{ icon(t.icon) }}<strong>{{ t.title }}</strong></a></li>{% endfor %}
+        </ul>
+      </div>
     </div>
   </div>
 </section>

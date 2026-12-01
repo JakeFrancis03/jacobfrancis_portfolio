@@ -1,0 +1,12 @@
+<ol class="timeline">
+  {% for e in site.experience %}
+  <li>
+    <span class="when">{{ e.when }}</span>
+    <strong>{{ e.title }}</strong>
+    <span class="org">{{ e.org }}{% if e.type %} · {{ e.type }}{% endif %}</span>
+    {% if e.where %}<span class="where">{{ e.where }}</span>{% endif %}
+    {% if e.points %}<ul class="points">{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>{% endif %}
+    {% if e.link %}<a class="link small" href="{{ e.link.url }}" target="_blank" rel="noopener">{{ e.link.label }} {{ icon('ext') }}</a>{% endif %}
+  </li>
+  {% endfor %}
+</ol>

@@ -1,12 +1,14 @@
 # Site-wide settings. Edit these and the whole site updates on the next build.
 name: Jacob Francis
 full_name: Jacob S. Francis
-tagline: "| GIS | Urban Planning | Data Analytics |"
+tagline: "| Urban & Transit Planning | GIS | Data Analytics |"
 subtitle: GIS and Planning Portfolio
-role: GIS specialist and transit planner
-bio: Urban & Regional Planning and Geography & Sustainability student at Miami University (GISci Certificate, May 2027). I use GIS, data, and field work to make transit and land-use decisions clearer, from ridership studies and parking inventories to corridor plans and dashboards.
+bio:
+  - Planning and transportation professional experienced at the intersection of transit, construction and project management, and technical analysis.
+  - Receiving a double B.A. from Miami University in Urban Planning & Sustainable Development, with a subsequent certificate in GIS. Professional experience in local government, transit agencies, engineering consulting, and construction & property management.
+  - At Arcadis, I work alongside project teams across a wide variety of transit and technology related concepts, delivering data analysis, operations support, and system design solutions directly to clients. Further experience self-employed as an Airbnb and student rental property manager and employed at Miami University as a teacher's assistant.
 url: https://portfolio.jsfrancis.com
-description: GIS, urban planning, and data analytics portfolio of Jacob S. Francis, Miami University.
+description: Urban and transit planning, GIS, and data analytics portfolio of Jacob S. Francis, Miami University.
 headshot: headshot.jpg
 resume: assets/docs/Jacob.Francis.Resume.pdf
 email: jfrancy03@jsfrancis.com
@@ -14,13 +16,71 @@ linkedin: https://www.linkedin.com/in/jacob-francis-46b7422b3/
 github: https://github.com/JakeFrancis03?tab=repositories
 storymap: https://arcg.is/04PCq40
 
-# Shown on the home page
+# Shown on the home and About pages (from LinkedIn)
 experience:
-  - { org: Arcadis Consulting, role: Transportation Engineering Intern, when: May 2026 - Present }
-  - { org: Miami University, role: "Teaching Assistant, GEO 441 & GEO 451", when: Nov 2025 - Present }
-  - { org: Butler County Regional Transit Authority, role: Transit Planning Intern, when: Jan - Aug 2026 }
-  - { org: City of Hamilton Planning Department, role: Planning & Zoning Intern, when: May - Aug 2025 }
-skills: [ArcGIS Pro, ArcGIS Online, ArcPy, QGIS, Python, SQL, Power BI, Excel, AutoCAD, Adobe Creative Cloud, Remote sensing, Spatial analysis]
+  - title: Transportation/ITS Engineering Intern
+    org: Arcadis
+    type: Internship
+    when: Apr 2026 - Present
+    where: Cincinnati, Ohio · On-site
+    points:
+      - Transit Technology Implementation (Mobile & Electronic Fares, GTFS, Workforce Management, ERP).
+      - Bus Rapid Transit (BRT) System Design and Implementation.
+      - Project Management and Business Development.
+  - title: Teaching Assistant
+    org: Miami University
+    type: Part-time
+    when: Jan 2026 - Present
+    where: Oxford, Ohio · Hybrid
+    points:
+      - GEO 451 - Introduction to Planning
+      - GEO 441 - Geographic Information Systems
+      - GEO 201 - Place & People
+      - GEO 101 - Introduction to Geography
+  - title: Rental Property Owner
+    org: Airbnb
+    type: Part-time
+    when: Aug 2024 - Present
+    where: Oxford, Ohio · On-site
+    points:
+      - 5 Star Rating Across 35+ Guest Visits
+      - Grossing over $15,000 YTD
+    link: { label: Rental Property Listing, url: "https://www.airbnb.com/rooms/37062569" }
+  - title: Transit Planning Intern
+    org: Butler County Regional Transit Authority
+    type: Part-time
+    when: Jan 2026 - Aug 2026
+    where: Middletown, Ohio · Hybrid
+    points:
+      - Transit Planning, Scheduling, and Bidding
+      - Geospatial Analysis (Ridership, Modal Split, Demographics)
+      - Onboard and Stationary Upkeep & Maintenance
+  - title: Director of Philanthropy
+    org: Kappa Sigma Fraternity
+    type: Part-time
+    when: Nov 2025 - May 2026
+    where: Oxford, Ohio
+    points:
+      - Organized a campus-wide philanthropic event that raised money for veterans in need by having over 200 individuals participate in a ruck mile that raised over $20,000.
+  - title: Vice President of Membership
+    org: Kappa Sigma Fraternity
+    type: Part-time
+    when: Nov 2024 - Nov 2025
+    where: Oxford, Ohio
+    points:
+      - Recruited 50+ new members to the chapter.
+      - $20,000 philanthropy dollars donated to the Military Heroes Foundation (1st of total 28 Miami Chapters).
+      - Cumulative chapter GPA of 3.30 (4th of total 28 Miami Chapters).
+  - title: Planning and Zoning Intern
+    org: City of Hamilton, Ohio
+    type: Internship
+    when: May 2025 - Aug 2025
+    where: Hamilton, Ohio · On-site
+    points:
+      - Plan and Code Writing, Analysis
+      - Site Plan and Proposal Review
+      - Code Compliance
+skills: [ArcGIS Pro, ArcGIS Online, ArcPy, QGIS, Python, SQL, Power BI, Excel, Word, AutoCAD, Adobe Creative Cloud, Remote sensing, Spatial analysis, LLMs]
 
 # Top navigation, in order. Each item points at a page slug or a full URL.
 nav:

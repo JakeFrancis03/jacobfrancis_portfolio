@@ -123,6 +123,8 @@ def build():
         meta, body = read_md(f)
         for src in re.findall(r'src="assets/img/([^"]+)"', body):
             check_img(src, f.name)
+        if "<!-- experience -->" in body:
+            body = body.replace("<!-- experience -->", env.get_template("experience.html").render())
         pages[f.stem] = dict(meta, body=body)
 
     n_maps = sum(len(g["items"]) for g in gis["groups"])
