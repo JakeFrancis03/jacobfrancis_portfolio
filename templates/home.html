@@ -19,29 +19,31 @@
   </div>
 </section>
 
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-head"><h2>Experience</h2><a class="link" href="about.html">More about me {{ icon('arrow') }}</a></div>
+    <div class="exp-grid">{% include "experience.html" %}</div>
+  </div>
+</section>
+
 <section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>Academic work</h2><a class="link" href="academic.html">All academic work {{ icon('arrow') }}</a></div>
+    {% set tiles = academic %}{% include "tiles.html" %}
+  </div>
+</section>
+
+<section class="section alt">
   <div class="wrap">
     <div class="section-head"><h2>Recent work</h2><a class="link" href="projects.html">All projects {{ icon('arrow') }}</a></div>
     <div class="card-grid three">{% for p in projects[:3] %}{% include "card.html" %}{% endfor %}</div>
   </div>
 </section>
 
-<section class="section alt">
+<section class="section">
   <div class="wrap">
-    <div class="section-head"><h2>Experience</h2><a class="link" href="about.html">More about me {{ icon('arrow') }}</a></div>
-    <div class="exp-grid">{% include "experience.html" %}</div>
-    <div class="home-bottom">
-      <div>
-        <h2>Tools</h2>
-        <ul class="chips">{% for s in site.skills %}<li>{{ s }}</li>{% endfor %}</ul>
-      </div>
-      <div>
-        <h2>Academic work</h2>
-        <ul class="mini-list">
-          {% for t in academic %}<li><a href="{{ t.href }}">{{ icon(t.icon) }}<strong>{{ t.title }}</strong></a></li>{% endfor %}
-        </ul>
-      </div>
-    </div>
+    <div class="section-head"><h2>Tools</h2></div>
+    <ul class="chips">{% for s in site.skills %}<li>{{ s }}</li>{% endfor %}</ul>
   </div>
 </section>
 {% endblock %}
