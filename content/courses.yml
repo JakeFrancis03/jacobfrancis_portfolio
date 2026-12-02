@@ -36,4 +36,4 @@
 - { class: STA 261, topic: Statistics, desc: "Statistical methods for data analysis, including probability, inference, and distribution." }
 - { class: UNV 101, topic: I Am Miami, desc: "A first-year seminar designed to help students transition to university life and campus culture." }
 - { class: GEO 448, topic: Remote Sensing, desc: "Remote sensing tools and applications: acquiring, processing, and analyzing satellite and aerial imagery." }
-- { class: CEC, topic: Construction Management, desc: "An introduction to construction management, covering project planning, scheduling, cost, and delivery." }
+- { class: CEC 325, topic: Construction Management, desc: "An introduction to construction management, covering project planning, scheduling, cost, and delivery." }
