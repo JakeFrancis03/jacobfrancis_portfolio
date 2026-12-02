@@ -17,7 +17,7 @@ GISci is the theoretical foundation for all spatially driven technologies, such 
 
 ## Miami University Courses
 
-Every course I have taken at Miami University. Courses marked with a semester are in progress or upcoming.
+Courses I have taken at Miami University.
 
 <!-- courses -->
 

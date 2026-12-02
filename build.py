@@ -126,7 +126,7 @@ def build():
         if "<!-- experience -->" in body:
             body = body.replace("<!-- experience -->", env.get_template("experience.html").render())
         if "<!-- courses -->" in body:
-            courses = sorted(load_yaml(CONTENT / "courses.yml"), key=lambda c: (c["class"].split()[0], int(c["class"].split()[1])))
+            courses = sorted(load_yaml(CONTENT / "courses.yml"), key=lambda c: (c["class"].split()[0], int(c["class"].split()[1]) if len(c["class"].split()) > 1 else 0))
             body = body.replace("<!-- courses -->", env.get_template("courses.html").render(courses=courses))
         if "<!-- extracurriculars -->" in body:
             body = body.replace("<!-- extracurriculars -->", env.get_template("experience.html").render(items=site["extracurriculars"]))

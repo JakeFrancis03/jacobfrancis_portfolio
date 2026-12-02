@@ -39,15 +39,3 @@ chips.forEach((chip) => chip.addEventListener('click', () => {
   });
 }));
 
-// Course search
-const cs = document.querySelector('.course-search');
-if (cs) {
-  const rows = [...document.querySelectorAll('.courses tbody tr')];
-  const count = document.querySelector('.course-count');
-  cs.addEventListener('input', () => {
-    const q = cs.value.trim().toLowerCase();
-    let n = 0;
-    rows.forEach((r) => { const show = !q || r.textContent.toLowerCase().includes(q); r.hidden = !show; if (show) n++; });
-    count.textContent = n + (n === 1 ? ' course' : ' courses');
-  });
-}
